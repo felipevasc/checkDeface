@@ -1,0 +1,3 @@
+Macro or script not found:
+ 
+./imageJ/processar_captcha_h.ijm

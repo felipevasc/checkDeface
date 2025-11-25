@@ -1,0 +1,1 @@
+"./imageJ/linux/ImageJ" -batch "./imageJ/processar_captcha.ijm" > log.txt

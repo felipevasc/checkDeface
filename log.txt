@@ -1,0 +1,10 @@
+--- Processando arquivo: ./captcha/1.png ---
+--- ID: 1.png ---
+--- TITLE: 1.png (red)
+--- TITLE: 1.png (green) ---
+--- TITLE: 1.png (blue) ---
+  - Aplicando processamento secundario...
+    - Imagem salva em: ./captcha/5.png
+    - Imagem salva em: ./captcha/6.png
+    - Imagem salva em: ./captcha/7.png
+--- Finalizado: ./captcha/1.png ---

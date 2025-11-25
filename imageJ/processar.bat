@@ -1,0 +1,1 @@
+".\windows\ImageJ.exe" -batch ".\processar_imagej3.ijm" ".\model\imagens" > log.txt
